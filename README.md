@@ -36,5 +36,3 @@ React · TypeScript · Redux Toolkit · TanStack Query · Zustand · D3.js · Vi
 ### Contacts
 
 [mr.kymman@gmail.com](mailto:mr.kymman@gmail.com) · [Telegram](https://t.me/totonaq) · [LinkedIn](https://www.linkedin.com/in/den-tz/)
-
-<sub>Older repositories (2015–2018) are early projects and are archived.</sub>
